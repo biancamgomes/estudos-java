@@ -1,4 +1,4 @@
-package colecoes;
+package arrayselistas;
 import java.util.Scanner;
 
 public class Dobro {

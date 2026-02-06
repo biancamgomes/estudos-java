@@ -1,4 +1,4 @@
-package colecoes;
+package arrayselistas;
 import java.util.Scanner;
 
 /* 1. Peça ao usuário quantas notas ele quer digitar.
